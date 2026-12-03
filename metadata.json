@@ -1,0 +1,6 @@
+{
+  "name": "หอผู้ป่วยกุมารเวชกรรม โรงพยาบาลสมเด็จพระยุพราชเวียงสระ",
+  "description": "ระบบบันทึกข้อมูลทางการพยาบาล ความพึงพอใจ ตัวชี้วัด และเอกสารประจำหอผู้ป่วยกุมารเวชกรรม โรงพยาบาลสมเด็จพระยุพราชเวียงสระ เชื่อมต่อ Google Sheets",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
